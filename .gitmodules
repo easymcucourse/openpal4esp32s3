@@ -1,0 +1,3 @@
+[submodule "refs/sdlpal"]
+	path = refs/sdlpal
+	url = https://github.com/sdlpal/sdlpal.git
